@@ -1,98 +1,50 @@
-<h1 align="center">Sajan Adhikari</h1>
-<h3 align="center">Full-Stack Developer  | Cloud & DevOps Enthusiast</h3>
+# Four ways to meet Sajan
 
-<p align="center">
-Building scalable web applications with strong backend architecture and production-ready deployments.
-</p>
+Four complete profile directions, each on its own branch. These are design explorations; none is applied to the live profile. The original green concept remains available on `profile/engineering-story`.
 
-## About Me
+## [The Editorial](https://github.com/sajan69/sajan69/blob/profile/editorial/README.md)
 
-I’m a backend-focused software developer with experience designing APIs, building full-stack systems, and deploying applications to the cloud. I care about clean architecture, maintainability, and real-world usability.
+[![The Editorial preview](./assets/editorial.svg)](https://github.com/sajan69/sajan69/blob/profile/editorial/README.md)
 
-- Experience building and deploying Django and Node.js applications
-- Interested in scalable backend systems and cloud infrastructure
-- Open to collaborating on cloud-native and AI-driven products
+**Visual direction:** Bold type, cobalt and vermilion, numbered case studies.  
+**Emphasis:** Product ownership and confident presentation.
 
-## Technical Expertise
+[Open the complete design →](https://github.com/sajan69/sajan69/blob/profile/editorial/README.md)
 
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+## [The Systems Console](https://github.com/sajan69/sajan69/blob/profile/systems-console/README.md)
 
-### Backend & APIs
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Django REST](https://img.shields.io/badge/DRF-ff1709?style=for-the-badge&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+[![The Systems Console preview](./assets/systems-console.svg)](https://github.com/sajan69/sajan69/blob/profile/systems-console/README.md)
 
-- REST API design and implementation  
-- Authentication & authorization systems  
-- Database modeling  
-- API documentation (Swagger)
+**Visual direction:** Dark panels, cyan and amber, an inspection-first rhythm.  
+**Emphasis:** Backend, cloud, and security engineering.
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+[Open the complete design →](https://github.com/sajan69/sajan69/blob/profile/systems-console/README.md)
 
-- Component-driven architecture  
-- State management  
-- API integration and performance optimization  
+## [The Personal Atlas](https://github.com/sajan69/sajan69/blob/profile/personal-atlas/README.md)
 
-### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405e?style=for-the-badge&logo=sqlite&logoColor=white)
+[![The Personal Atlas preview](./assets/personal-atlas.svg)](https://github.com/sajan69/sajan69/blob/profile/personal-atlas/README.md)
 
-### Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white)
+**Visual direction:** Warm print colors, serif type, mountains flowing into the coast.  
+**Emphasis:** Your story, curiosity, and Nepal-to-Australia identity.
 
-- CI/CD pipelines  
-- Containerized deployments  
-- S3-based static/media hosting  
-- Cloud environment configuration  
+[Open the complete design →](https://github.com/sajan69/sajan69/blob/profile/personal-atlas/README.md)
 
-### Project Management & Collaboration
-![ClickUp](https://img.shields.io/badge/ClickUp-7B68EE?style=for-the-badge&logo=clickup&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+## [The Builder’s Workbench](https://github.com/sajan69/sajan69/blob/profile/builders-workbench/README.md)
 
-- Agile workflows  
-- Sprint planning  
-- Technical documentation  
-- Version control best practices  
+[![The Builder’s Workbench preview](./assets/builders-workbench.svg)](https://github.com/sajan69/sajan69/blob/profile/builders-workbench/README.md)
 
-## Selected Projects
+**Visual direction:** A playful desktop collage, paper notes, and colorful project windows.  
+**Emphasis:** Your range as a practical product builder.
 
-**CodeFrontier**  
-A structured platform built to explore scalable backend architecture and clean API development practices.
+[Open the complete design →](https://github.com/sajan69/sajan69/blob/profile/builders-workbench/README.md)
 
-**RentAll**  
-Vehicle rental service platform designed with backend-first architecture and database-driven workflows.
+## Compare the directions
 
-**Get Identity**  
-Personal portfolio platform showcasing projects and technical work.
+| Direction | First impression | Personality | Best fit |
+| :--- | :--- | :--- | :--- |
+| Editorial | Confident and polished | Direct, intentional | Product and full-stack roles |
+| Systems Console | Technical and focused | Analytical, precise | Backend, cloud, and security roles |
+| Personal Atlas | Warm and memorable | Curious, grounded | A personal introduction with professional depth |
+| Builder’s Workbench | Expressive and hands-on | Inventive, approachable | A varied product portfolio |
 
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sajan69&theme=vision-friendly-dark" />
-  <br/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sajan69&theme=github_dark" /></p>
-
-## Connect
-
-- LinkedIn: https://linkedin.com/in/sajanadhikari  
-- Medium: https://medium.com/@sajan_adhikari  
-
-<p align="center">
-Focused on building reliable systems and continuously improving engineering depth.
-</p>
+The strongest hybrid to try next: **Workbench’s personality, Editorial’s project clarity, and Atlas’s personal story.**
