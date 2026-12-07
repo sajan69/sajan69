@@ -2,6 +2,8 @@
 
 Four complete profile directions, each on its own branch. These are design explorations; none is applied to the live profile. The original green concept remains available on `profile/engineering-story`.
 
+![All four design directions at a glance](./assets/comparison.svg)
+
 ## [The Editorial](https://github.com/sajan69/sajan69/blob/profile/editorial/README.md)
 
 [![The Editorial preview](./assets/editorial.svg)](https://github.com/sajan69/sajan69/blob/profile/editorial/README.md)
