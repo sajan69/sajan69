@@ -16,15 +16,15 @@ Previously: Django/PostgreSQL CRM and CMS work at **Reev InfoTech**, and React/N
 
 ## Things you can open and explore
 
-[![RosterPocket: A little more room for real life.](./assets/project-0.svg)](https://github.com/sajan69/roster-pocket)
+[![RosterPocket: A little more room for real life.](./assets/project-0-vector.svg)](https://github.com/sajan69/roster-pocket)
 
 Preview extra shifts, check schedule conflicts, and keep planned hours separate from actual work.
 
-[![QueryScope: See the query behind the code.](./assets/project-1.svg)](https://github.com/sajan69/queryscope)
+[![QueryScope: See the query behind the code.](./assets/project-1-vector.svg)](https://github.com/sajan69/queryscope)
 
 Django ORM profiling: compare query counts, timings, SQL, and execution plans.
 
-[![ExposureQueue: Give security review a workflow.](./assets/project-2.svg)](https://github.com/sajan69/exposure-queue)
+[![ExposureQueue: Give security review a workflow.](./assets/project-2-vector.svg)](https://github.com/sajan69/exposure-queue)
 
 A local analyst workspace for asset/CVE findings, dated KEV and EPSS evidence, decisions, and review history.
 
