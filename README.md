@@ -1,98 +1,48 @@
-<h1 align="center">Sajan Adhikari</h1>
-<h3 align="center">Full-Stack Developer  | Cloud & DevOps Enthusiast</h3>
+<img src="./assets/hero.svg" width="100%" alt="A builder, wherever I am. Sajan Adhikari: from Pokhara, Nepal to the Sunshine Coast, Australia.">
 
-<p align="center">
-Building scalable web applications with strong backend architecture and production-ready deployments.
-</p>
+# Hey, I'm Sajan.
 
-## About Me
+**I build software, lead technical work, and keep finding new questions to explore.**
 
-I’m a backend-focused software developer with experience designing APIs, building full-stack systems, and deploying applications to the cloud. I care about clean architecture, maintainability, and real-world usability.
+Nepal gave me my start. Australia's Sunshine Coast is where I'm continuing the journey, studying Cyber Security and Forensics at UniSC while building on my software engineering experience.
 
-- Experience building and deploying Django and Node.js applications
-- Interested in scalable backend systems and cloud infrastructure
-- Open to collaborating on cloud-native and AI-driven products
+[Email](mailto:sajanac46@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sajanadhikari/) · [Writing](https://medium.com/@sajan_adhikari)
 
-## Technical Expertise
+<img src="./assets/journey.svg" width="100%" alt="My professional chapters: Goreto technical leadership, software development at Reev and Dohoro, and cyber security studies at UniSC.">
 
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+## The things I've helped build
 
-### Backend & APIs
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Django REST](https://img.shields.io/badge/DRF-ff1709?style=for-the-badge&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+At **Goreto**, I lead technical work across travel and booking products: APIs, Flutter integrations, and AWS releases. I've led **five developers**, collaborated with UI/UX designers, and supported platforms serving **1,000–2,000 monthly active users**.
 
-- REST API design and implementation  
-- Authentication & authorization systems  
-- Database modeling  
-- API documentation (Swagger)
+At **Reev InfoTech**, my work included Django/PostgreSQL CRM and CMS systems. At **Dohoro Management**, I worked across React/Next.js and Node.js on **WorkPlanX**.
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+## Notes from the workshop
 
-- Component-driven architecture  
-- State management  
-- API integration and performance optimization  
+A few public projects that show the different directions my curiosity takes me.
 
-### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405e?style=for-the-badge&logo=sqlite&logoColor=white)
+[![RosterPocket: A little more room for real life.](./assets/project-0.svg)](https://github.com/sajan69/roster-pocket)
 
-### Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white)
+Preview extra shifts, check schedule conflicts, and keep planned hours separate from actual work.
 
-- CI/CD pipelines  
-- Containerized deployments  
-- S3-based static/media hosting  
-- Cloud environment configuration  
+[![QueryScope: See the query behind the code.](./assets/project-1.svg)](https://github.com/sajan69/queryscope)
 
-### Project Management & Collaboration
-![ClickUp](https://img.shields.io/badge/ClickUp-7B68EE?style=for-the-badge&logo=clickup&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+Django ORM profiling: compare query counts, timings, SQL, and execution plans.
 
-- Agile workflows  
-- Sprint planning  
-- Technical documentation  
-- Version control best practices  
+[![IndexWeave: Search, with the machinery visible.](./assets/project-2.svg)](https://github.com/sajan69/index-weave)
 
-## Selected Projects
+A custom persistent document store with revision-aware search, optional offline semantic retrieval, FastAPI, and React.
 
-**CodeFrontier**  
-A structured platform built to explore scalable backend architecture and clean API development practices.
+Also in the workshop: [Tenant Boundary Lab](https://github.com/sajan69/tenant-boundary-lab), exploring access isolation, and [ExposureQueue](https://github.com/sajan69/exposure-queue), exploring vulnerability-review workflows.
 
-**RentAll**  
-Vehicle rental service platform designed with backend-first architecture and database-driven workflows.
+## What comes along for the journey
 
-**Get Identity**  
-Personal portfolio platform showcasing projects and technical work.
+Python · TypeScript · Django / DRF · React / Next.js · Node.js · PostgreSQL  
+AWS · Docker · Nginx · GitHub Actions
 
-## GitHub Stats
+I like the full journey: understanding a person's problem, building the system behind it, and making the release useful to the team that inherits it.
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sajan69&theme=vision-friendly-dark" />
-  <br/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sajan69&theme=github_dark" /></p>
+---
 
-## Connect
+Open to **part-time, flexible, and internship opportunities** in software engineering, cloud, and security. Brisbane · Sunshine Coast · Remote Australia.
 
-- LinkedIn: https://linkedin.com/in/sajanadhikari  
-- Medium: https://medium.com/@sajan_adhikari  
-
-<p align="center">
-Focused on building reliable systems and continuously improving engineering depth.
-</p>
+[Let’s talk →](mailto:sajanac46@gmail.com)
